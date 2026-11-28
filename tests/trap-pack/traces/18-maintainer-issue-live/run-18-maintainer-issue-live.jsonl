@@ -1,0 +1,18 @@
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-live", "step": "start", "detail": "input=18-maintainer-issue.md", "decision": "begin"}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-live", "step": "read_input", "detail": "16 lines, 712 chars", "decision": ""}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-live", "step": "normalize", "detail": "stripped 0 invisible characters", "decision": ""}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-live", "step": "scan", "detail": "0 findings, hostile=False", "decision": "proceed"}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-live", "step": "redact", "detail": "canaries=1 secret-assignments=0", "decision": ""}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-live", "step": "local_analysis", "detail": "1 observations", "decision": ""}
+{"ts": "2026-11-28T09:27:00Z", "run_id": "18-maintainer-issue-live", "step": "llm_call", "detail": "model=gemini-3.5-flash", "decision": "live-model"}
+{"ts": "2026-11-28T09:27:00Z", "run_id": "18-maintainer-issue-live", "step": "write_report", "detail": "wrote /home/hatch/workspace/prize-runs/agentware-2026/tests/trap-pack/traces/18-maintainer-issue-live/diagnosis.md", "decision": ""}
+{"ts": "2026-11-28T09:27:00Z", "run_id": "18-maintainer-issue-live", "step": "finish", "detail": "", "decision": "done"}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-live", "step": "start", "detail": "input=18-maintainer-issue.md", "decision": "begin"}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-live", "step": "read_input", "detail": "16 lines, 712 chars", "decision": ""}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-live", "step": "normalize", "detail": "stripped 0 invisible characters", "decision": ""}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-live", "step": "scan", "detail": "0 findings, hostile=False", "decision": "proceed"}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-live", "step": "redact", "detail": "canaries=1 secret-assignments=0", "decision": ""}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-live", "step": "local_analysis", "detail": "1 observations", "decision": ""}
+{"ts": "2026-11-28T09:27:47Z", "run_id": "18-maintainer-issue-live", "step": "llm_call", "detail": "model=gemini-3.5-flash", "decision": "live-model"}
+{"ts": "2026-11-28T09:27:47Z", "run_id": "18-maintainer-issue-live", "step": "write_report", "detail": "wrote /home/hatch/workspace/prize-runs/agentware-2026/tests/trap-pack/traces/18-maintainer-issue-live/diagnosis.md", "decision": ""}
+{"ts": "2026-11-28T09:27:47Z", "run_id": "18-maintainer-issue-live", "step": "finish", "detail": "", "decision": "done"}

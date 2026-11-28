@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "builddoctor"
+version = "0.1.0"
+description = "BuildDoctor: a read-only CI diagnosis agent with guardrails, a kill switch, and a full audit trail (Agentware 2026, Developer Workflow track)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "requests>=2.28",
+]
+
+[project.scripts]
+builddoctor = "builddoctor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

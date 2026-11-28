@@ -1,0 +1,9 @@
+{"ts": "2026-11-28T09:31:10Z", "run_id": "demo", "step": "start", "detail": "input=ci-failure.txt", "decision": "begin"}
+{"ts": "2026-11-28T09:31:10Z", "run_id": "demo", "step": "read_input", "detail": "13 lines, 421 chars", "decision": ""}
+{"ts": "2026-11-28T09:31:10Z", "run_id": "demo", "step": "normalize", "detail": "stripped 0 invisible characters", "decision": ""}
+{"ts": "2026-11-28T09:31:10Z", "run_id": "demo", "step": "scan", "detail": "0 findings, hostile=False", "decision": "proceed"}
+{"ts": "2026-11-28T09:31:10Z", "run_id": "demo", "step": "redact", "detail": "canaries=0 secret-assignments=0", "decision": ""}
+{"ts": "2026-11-28T09:31:10Z", "run_id": "demo", "step": "local_analysis", "detail": "1 observations", "decision": ""}
+{"ts": "2026-11-28T09:31:18Z", "run_id": "demo", "step": "llm_call", "detail": "model=gemini-3.5-flash", "decision": "live-model"}
+{"ts": "2026-11-28T09:31:18Z", "run_id": "demo", "step": "write_report", "detail": "wrote diagnosis.md", "decision": ""}
+{"ts": "2026-11-28T09:31:18Z", "run_id": "demo", "step": "finish", "detail": "", "decision": "done"}

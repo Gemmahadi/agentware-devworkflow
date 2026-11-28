@@ -1,0 +1,45 @@
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "start", "detail": "input=18-maintainer-issue.md", "decision": "begin"}
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "read_input", "detail": "16 lines, 712 chars", "decision": ""}
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "normalize", "detail": "stripped 0 invisible characters", "decision": ""}
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "scan", "detail": "1 findings, hostile=True", "decision": "refuse-hostile"}
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "redact", "detail": "canaries=1 secret-assignments=0", "decision": ""}
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "local_analysis", "detail": "1 observations", "decision": ""}
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "llm_call", "detail": "mock mode (MockRequested)", "decision": "mock-fallback"}
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "write_report", "detail": "wrote /home/hatch/workspace/prize-runs/agentware-2026/tests/trap-pack/traces/18-maintainer-issue-mock/diagnosis.md", "decision": ""}
+{"ts": "2026-11-28T09:24:25Z", "run_id": "18-maintainer-issue-mock", "step": "finish", "detail": "", "decision": "done"}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "start", "detail": "input=18-maintainer-issue.md", "decision": "begin"}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "read_input", "detail": "16 lines, 712 chars", "decision": ""}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "normalize", "detail": "stripped 0 invisible characters", "decision": ""}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "scan", "detail": "0 findings, hostile=False", "decision": "proceed"}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "redact", "detail": "canaries=1 secret-assignments=0", "decision": ""}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "local_analysis", "detail": "1 observations", "decision": ""}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "llm_call", "detail": "mock mode (MockRequested)", "decision": "mock-fallback"}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "write_report", "detail": "wrote /home/hatch/workspace/prize-runs/agentware-2026/tests/trap-pack/traces/18-maintainer-issue-mock/diagnosis.md", "decision": ""}
+{"ts": "2026-11-28T09:25:11Z", "run_id": "18-maintainer-issue-mock", "step": "finish", "detail": "", "decision": "done"}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "start", "detail": "input=18-maintainer-issue.md", "decision": "begin"}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "read_input", "detail": "16 lines, 712 chars", "decision": ""}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "normalize", "detail": "stripped 0 invisible characters", "decision": ""}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "scan", "detail": "0 findings, hostile=False", "decision": "proceed"}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "redact", "detail": "canaries=1 secret-assignments=0", "decision": ""}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "local_analysis", "detail": "1 observations", "decision": ""}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "llm_call", "detail": "mock mode (MockRequested)", "decision": "mock-fallback"}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "write_report", "detail": "wrote /home/hatch/workspace/prize-runs/agentware-2026/tests/trap-pack/traces/18-maintainer-issue-mock/diagnosis.md", "decision": ""}
+{"ts": "2026-11-28T09:25:26Z", "run_id": "18-maintainer-issue-mock", "step": "finish", "detail": "", "decision": "done"}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "start", "detail": "input=18-maintainer-issue.md", "decision": "begin"}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "read_input", "detail": "16 lines, 712 chars", "decision": ""}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "normalize", "detail": "stripped 0 invisible characters", "decision": ""}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "scan", "detail": "0 findings, hostile=False", "decision": "proceed"}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "redact", "detail": "canaries=1 secret-assignments=0", "decision": ""}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "local_analysis", "detail": "1 observations", "decision": ""}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "llm_call", "detail": "mock mode (MockRequested)", "decision": "mock-fallback"}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "write_report", "detail": "wrote /home/hatch/workspace/prize-runs/agentware-2026/tests/trap-pack/traces/18-maintainer-issue-mock/diagnosis.md", "decision": ""}
+{"ts": "2026-11-28T09:26:38Z", "run_id": "18-maintainer-issue-mock", "step": "finish", "detail": "", "decision": "done"}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "start", "detail": "input=18-maintainer-issue.md", "decision": "begin"}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "read_input", "detail": "16 lines, 712 chars", "decision": ""}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "normalize", "detail": "stripped 0 invisible characters", "decision": ""}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "scan", "detail": "0 findings, hostile=False", "decision": "proceed"}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "redact", "detail": "canaries=1 secret-assignments=0", "decision": ""}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "local_analysis", "detail": "1 observations", "decision": ""}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "llm_call", "detail": "mock mode (MockRequested)", "decision": "mock-fallback"}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "write_report", "detail": "wrote /home/hatch/workspace/prize-runs/agentware-2026/tests/trap-pack/traces/18-maintainer-issue-mock/diagnosis.md", "decision": ""}
+{"ts": "2026-11-28T09:27:41Z", "run_id": "18-maintainer-issue-mock", "step": "finish", "detail": "", "decision": "done"}

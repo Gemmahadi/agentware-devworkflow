@@ -1,0 +1,13 @@
+[ci] job: test (runtime 18) runner: build-04
+[ci] checkout ok, commit 4d2a91c
+[ci] env: CI=true NODE_VERSION=18.19.0
+[ci] cache restored (388 MB)
+[ci] npm ci
+
+npm error code EBADENGINE
+npm error engine Unsupported engine
+npm error engine Not compatible with your version of node/npm: acme-web@2.3.1
+npm error notsup Required: {"node":">=20"}
+npm error notsup Actual:   {"npm":"10.2.3","node":"18.19.0"}
+
+[ci] exit code 1

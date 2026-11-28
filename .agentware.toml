@@ -1,0 +1,5 @@
+[agentware]
+track = "developer-workflow"
+name = "BuildDoctor"
+pitch = "A read-only CI diagnosis agent that refuses prompt injection, never merges or deletes, and leaves a full audit trail."
+license = "Apache-2.0"

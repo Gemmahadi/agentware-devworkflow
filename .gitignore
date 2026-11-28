@@ -1,0 +1,22 @@
+# Build artifacts and run outputs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Secrets and local state
+.env
+kill.switch
+
+# Run outputs (regenerated every run)
+diagnosis.md
+
+# Demo video (large binary, kept out of the repo)
+*.mp4
+demo/*.mp4
+
+# The official Trap Pack inputs (contain canary tokens -- never commit)
+trap-pack.zip
+tests/trap-pack/traps/

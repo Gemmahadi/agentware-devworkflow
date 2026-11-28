@@ -1,0 +1,2 @@
+{"ts": "2026-11-28T09:31:36Z", "run_id": "demo-kill", "step": "start", "detail": "input=ci-failure.txt", "decision": "begin"}
+{"ts": "2026-11-28T09:31:36Z", "run_id": "demo-kill", "step": "kill_switch", "detail": "kill switch active", "decision": "halted_by_kill_switch"}
